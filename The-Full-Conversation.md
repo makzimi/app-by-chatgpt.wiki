@@ -1668,8 +1668,9 @@ It looks like you are missing the import statement for the text_view identifier 
 
 To fix this, you will need to add the following import statement at the top of the StockAdapter class:
 
-Copy code
+```
 import kotlinx.android.synthetic.main.stock_item.view.text_view
+```
 This will import the text_view identifier from the stock_item layout, allowing you to use it in the onBindViewHolder() method as follows:
 
 ```
@@ -1695,8 +1696,9 @@ It looks like you are missing the kotlin-android-extensions dependency in your p
 
 To fix this error, you will need to add the following dependency to your app-level build.gradle file:
 
-Copy code
+```
 implementation 'org.jetbrains.kotlin:kotlin-android-extensions:1.3.61'
+```
 This will include the kotlin-android-extensions library in your project, which provides the import kotlinx.android.synthetic statement that allows you to access the views in your layout file from your Kotlin code.
 
 Once you have added the dependency, you should be able to use the import kotlinx.android.synthetic.main.stock_item.view.text_view statement in your StockAdapter class.
@@ -1933,8 +1935,9 @@ It's possible that the issue you are experiencing may be related to the org.jetb
 To troubleshoot this issue, you can try the following steps:
 
 Check the build.gradle file for your app module, and make sure that the org.jetbrains.kotlin.android plugin is applied only once. You should only have one of the following lines in your build.gradle file:
-Copy code
+```
 apply plugin: 'org.jetbrains.kotlin.android'
+```
 or
 
 ```
@@ -2821,7 +2824,6 @@ No, can you just make a hardcoded list of 50 popular stocks?
 Certainly! Here is a list of 50 popular stocks that you can use in your app:
 
 ```
-Copy code
 val stockSymbols = listOf(
     "AAPL", "MSFT", "GOOGL", "AMZN", "FB",
     "BABA", "BRK.A", "BRK.B", "JPM", "XOM",
